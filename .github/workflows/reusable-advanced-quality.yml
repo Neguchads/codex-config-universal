@@ -46,7 +46,7 @@ jobs:
           PYTHONPATH: .:src:scripts:tools
         run: python .github/advanced/benchmark.py
       - name: Retain machine-readable benchmark
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: benchmark-python
           path: benchmark-results.json
@@ -99,7 +99,7 @@ jobs:
           if [[ "$PKG" == pnpm ]]; then pnpm exec tsx .github/advanced/benchmark.ts
           else npm exec -- vite-node .github/advanced/benchmark.ts; fi
       - name: Retain machine-readable benchmark
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: benchmark-node
           path: benchmark-results.json
